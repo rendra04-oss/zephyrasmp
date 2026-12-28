@@ -1,0 +1,13 @@
+{
+  "name": "zephyra-smp-site",
+  "version": "13.0.0",
+  "private": true,
+  "description": "Website + toko rank Zephyra SMP untuk Vercel",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.0.0"
+  }
+}
