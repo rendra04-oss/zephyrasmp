@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "buildCommand": "cp -r assets admin public/",
+  "buildCommand": "cp -r assets admin public/",
   "outputDirectory": "public",
   "crons": [
     {
