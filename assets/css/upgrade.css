@@ -31,3 +31,28 @@ body{background:radial-gradient(90% 55% at 80% -5%,color-mix(in srgb,var(--az) 3
 input[type=text],select{border-radius:10px;min-height:48px}
 input[type=text]:focus,select:focus{box-shadow:0 0 0 4px color-mix(in srgb,var(--cy) 35%,transparent)}
 @media(prefers-reduced-motion:reduce){.hero-art:after{animation:none}.btn,.tile,.feat>*,.st{transition:none}}
+
+/* v16: ocean blue yang tenang, hierarki lebih rapi, nyaman di HP */
+:root{--az:#0b6fa8;--cy:#5cc8ea;--gold:#d9b56a;--r:12px;--lift:0 4px 0 var(--ink),0 14px 30px -20px #000a}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,color-mix(in srgb,var(--az) 22%,var(--bg)),var(--bg) 640px),var(--bg);background-attachment:scroll;line-height:1.65}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+#h1{filter:drop-shadow(0 4px 0 var(--ink))}
+.hero-art:after{opacity:.55}
+.srv{box-shadow:inset 0 1px 0 var(--hi),var(--lift)}
+.head{margin-bottom:20px}
+.head h2{letter-spacing:.01em;line-height:1.2}
+.tiles{gap:14px}
+.duo .box{padding:clamp(16px,4vw,24px)}
+.btn{min-height:46px;box-shadow:inset 0 1px 0 #fff5,inset 0 -3px 0 #0003,0 3px 0 var(--ink)}
+.feat>*:before,.tile:before{height:3px}
+.shopban{background-image:linear-gradient(110deg,color-mix(in srgb,var(--az) 28%,transparent),transparent 65%)}
+.addr,.rpanel,td{font-variant-numeric:tabular-nums}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+@media(max-width:600px){.tiles{gap:10px}.lead{font-size:1rem}.hero-art:after{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* v17: harmoni dengan admin yang baru dibenahi */
+.srv{isolation:isolate}
+@media(hover:hover){.btn:hover{box-shadow:inset 0 1px 0 #fff6,inset 0 -3px 0 #0003,0 6px 0 var(--ink),0 10px 24px -10px color-mix(in srgb,var(--cy) 45%,transparent)}}
