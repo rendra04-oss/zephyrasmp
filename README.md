@@ -1,3 +1,3 @@
 # zephyrasmp
 
-Website Zephyra SMP.
+Website Zephyra SMP (database tersambung).
