@@ -12,7 +12,7 @@ const handler = guard(async (req, ctx) => {
 
   let r;
   try {
-    r = await gateway().parseWebhook(raw, headers);
+    r = await gateway().parseWebhook(raw, headers, new URL(req.url));
   } catch (e) {
     if (e instanceof ApiError) await appLog('WEBHOOK ditolak: ' + e.message + ' dari ' + clientIp(req, ctx));
     throw e;
